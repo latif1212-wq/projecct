@@ -1,0 +1,157 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>LatifDev - Jasa Pembuatan Website</title>
+<meta name="claude:search" content="Landing page jasa pembuatan website LatifDev untuk UMKM, toko online, klinik, sekolah, dan usaha jasa. Berisi layanan, harga, alur pemesanan, FAQ, dan tombol konsultasi WhatsApp. Warna biru tua, putih, dan oranye.">
+<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;600;800&display=swap" rel="stylesheet">
+<style>
+:root{--navy:#102a56;--orange:#ff8a1f;--bg:#fff;--soft:#eef3fb;--text:#172033;--head:#102a56;--line:#d5deed;color-scheme:light;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+@media(prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#0c1527;--soft:#13213c;--text:#e4eaf5;--head:#fff;--line:#2b3d61;color-scheme:dark}}
+:root[data-theme="dark"]{--bg:#0c1527;--soft:#13213c;--text:#e4eaf5;--head:#fff;--line:#2b3d61;color-scheme:dark}
+html{scroll-behavior:smooth;scroll-padding-top:calc(80px + env(safe-area-inset-top,0px))}
+*{box-sizing:border-box;margin:0}
+body{background:var(--bg);color:var(--text);font:400 16px/1.65 "Plus Jakarta Sans",system-ui,sans-serif}
+.w{max-width:960px;margin:auto;padding:0 20px}
+h1,h2,h3{color:var(--head);line-height:1.2}
+h1{font-size:clamp(2rem,7vw,3.4rem);font-weight:800}
+h2{font-size:1.65rem;margin-bottom:24px}
+h3{font-size:1.05rem}
+section{padding:56px 0}
+.soft{background:var(--soft)}
+header{position:sticky;top:env(safe-area-inset-top,0px);background:var(--bg);border-bottom:1px solid var(--line);z-index:11}
+body::before{content:"";position:fixed;inset:0 0 auto;height:env(safe-area-inset-top,0px);background:var(--bg);z-index:12}
+nav{display:flex;flex-wrap:wrap;gap:8px 20px;align-items:center;justify-content:space-between;padding-top:12px;padding-bottom:12px}
+nav b{font-size:1.3rem;color:var(--head)}
+nav div{display:flex;gap:18px}
+nav div a{color:var(--text);text-decoration:none;font-size:.92rem}
+@media(max-width:620px){nav div{order:3;width:100%;justify-content:space-between}}
+.btn{display:inline-block;background:var(--orange);color:#14203a;font-weight:800;text-decoration:none;padding:13px 22px;border-radius:8px}
+nav .btn{padding:8px 14px;font-size:.9rem}
+.btn:hover{filter:brightness(1.08)}
+:focus-visible{outline:3px solid var(--orange);outline-offset:3px}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:24px}
+.grid>div{border-top:4px solid var(--orange);padding-top:12px}
+ul.check{padding:0;list-style:none}
+ul.check li{padding:12px 0;border-bottom:1px solid var(--line)}
+ul.check li::before{content:"✓ ";color:var(--orange);font-weight:800}
+.price,.end{background:#102a56;color:#fff;text-align:center}
+.price h2,.end h2{color:#fff}
+.big{font-size:clamp(2.4rem,10vw,4rem);font-weight:800;color:var(--orange);line-height:1.2}
+.price p,.end p{margin-bottom:22px}
+ol{padding-left:22px}
+ol li{padding:8px 0}
+ol li::marker{color:var(--orange);font-weight:800}
+details{border-bottom:1px solid var(--line);padding:14px 0}
+summary{cursor:pointer;font-weight:600}
+details p{padding-top:8px}
+footer{padding:28px 0;text-align:center;font-size:.9rem}
+footer a{color:inherit}
+
+.hero{background:radial-gradient(circle at 85% 20%,rgba(255,138,31,.45),transparent 42%),radial-gradient(circle at 0 100%,rgba(62,123,255,.4),transparent 45%),linear-gradient(rgba(255,255,255,.06) 1px,transparent 1px) 0 0/34px 34px,linear-gradient(90deg,rgba(255,255,255,.06) 1px,transparent 1px) 0 0/34px 34px,#0b1f44;color:#fff}
+.hero .w{display:grid;grid-template-columns:1.3fr .7fr;gap:40px;align-items:center;padding-top:72px;padding-bottom:72px}
+.hero h1{color:#fff}
+.phone{width:230px;margin:auto;background:#fff;color:#172033;border:9px solid #050d1f;border-radius:34px;overflow:hidden;transform:rotate(4deg);box-shadow:0 30px 60px rgba(0,0,0,.5)}
+.phone div{padding:14px}
+.phone .top{background:var(--orange);font-weight:800;padding:34px 14px}
+.phone .item{display:grid;grid-template-columns:1fr 1fr;gap:8px}
+.phone i{height:62px;border-radius:8px;background:#dbe6fa}
+.phone span{display:block;background:#1f9d55;color:#fff;text-align:center;border-radius:8px;padding:9px;font-size:.85rem;font-weight:800}
+.phone small{display:block;text-align:center;padding-bottom:10px}
+.grid>div{background:var(--bg);border:1px solid var(--line);border-top:4px solid var(--orange);border-radius:12px;padding:20px;transition:transform .2s}
+.grid>div:hover{transform:translateY(-5px)}
+.btn{border-radius:99px;box-shadow:0 8px 22px rgba(255,138,31,.35)}
+.price,.end{background:radial-gradient(circle at 50% 0,rgba(255,138,31,.35),transparent 60%),#102a56}
+.float{position:fixed;right:16px;bottom:16px;margin-bottom:env(safe-area-inset-bottom,0px);z-index:20;background:#1f9d55;color:#fff}
+footer{padding-bottom:90px}
+@media(max-width:700px){.hero .w{grid-template-columns:1fr}}
+@media(prefers-reduced-motion:reduce){.grid>div{transition:none}html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+<header><nav class="w">
+<b>LatifDev</b>
+<div><a href="#layanan">Layanan</a><a href="#harga">Harga</a><a href="#alur">Alur</a><a href="#faq">FAQ</a></div>
+<a class="btn wa">Konsultasi Gratis</a>
+</nav></header>
+
+<main>
+<section class="hero" style="padding:0"><div class="w">
+<div><h1>Usaha Anda Layak Punya Website Profesional</h1>
+<p style="margin:18px 0 26px">LatifDev membuatkan website untuk UMKM, toko online, klinik, sekolah, dan usaha jasa. Anda ceritakan kebutuhannya, kami yang urus pembuatannya.</p>
+<a class="btn wa">Order lewat WhatsApp</a></div>
+<div><div class="phone" aria-hidden="true"><div class="top">Toko Anda</div><div class="item"><i></i><i></i><i></i><i></i></div><div><span>Pesan via WhatsApp</span></div><small>Ilustrasi tampilan</small></div></div>
+</div></section>
+
+<section class="soft"><div class="w">
+<h2>Apakah usaha Anda mengalami ini?</h2>
+<div class="grid">
+<div><h3>Sulit ditemukan secara online</h3><p>Calon pelanggan mencari di internet, tetapi informasi usaha Anda belum ada.</p></div>
+<div><h3>Terlihat kurang profesional</h3><p>Orang ragu membeli atau mendaftar karena belum ada tempat resmi untuk mengenal usaha Anda.</p></div>
+<div><h3>Lelah menjawab hal yang sama</h3><p>Harga, alamat, dan jam buka ditanyakan berulang kali lewat chat.</p></div>
+</div></div></section>
+
+<section class="w" id="layanan">
+<h2>Layanan kami</h2>
+<div class="grid">
+<div><h3>Landing page</h3><p>Satu halaman untuk mempromosikan produk atau layanan.</p></div>
+<div><h3>Company profile</h3><p>Mengenalkan usaha, layanan, dan kontak Anda.</p></div>
+<div><h3>Toko online</h3><p>Memajang produk dan memudahkan pembeli memesan.</p></div>
+<div><h3>Website sekolah</h3><p>Profil, pengumuman, kegiatan, dan info pendaftaran.</p></div>
+</div></section>
+
+<section class="soft"><div class="w">
+<h2>Yang Anda dapatkan</h2>
+<ul class="check">
+<li>Tampilan rapi di HP</li>
+<li>Gratis domain dan hosting 1 tahun</li>
+<li>Revisi 3 kali</li>
+<li>Panduan mengelola website</li>
+</ul></div></section>
+
+<section class="price" id="harga"><div class="w">
+<h2>Kisaran harga</h2>
+<div class="big" style="font-size:clamp(1.7rem,7vw,3.4rem)">Rp100.000 – Rp750.000</div>
+<p>Pengerjaan 5–14 hari kerja, tergantung jenis website.</p>
+<a class="btn wa">Order sekarang</a>
+</div></section>
+
+<section class="w" id="alur">
+<h2>Alur pemesanan</h2>
+<ol>
+<li><b>Konsultasi</b>: ceritakan usaha dan kebutuhan Anda.</li>
+<li><b>Desain</b>: kami susun rancangan tampilannya.</li>
+<li><b>Pengerjaan</b>: rancangan dibuat menjadi website.</li>
+<li><b>Revisi</b>: sampaikan bagian yang ingin diubah.</li>
+<li><b>Website online</b>: siap dibagikan ke pelanggan.</li>
+</ol></section>
+
+<section class="soft" id="faq"><div class="w">
+<h2>Pertanyaan yang sering ditanyakan</h2>
+<details><summary>Berapa biayanya?</summary><p>Rp100.000 sampai Rp750.000. Harga akhir bergantung pada jenis dan fitur website.</p></details>
+<details><summary>Berapa lama pengerjaannya?</summary><p>Sekitar 5–14 hari kerja, tergantung jenis website.</p></details>
+<details><summary>Apakah ada biaya perpanjangan tahunan?</summary><p>Domain dan hosting gratis untuk tahun pertama. Tahun berikutnya ada biaya perpanjangan. Tanyakan besarnya saat konsultasi.</p></details>
+<details><summary>Bagaimana cara mengubah isi website?</summary><p>Anda mendapat panduan pengelolaan. Jika ada bagian yang membingungkan, tanyakan kepada kami.</p></details>
+</div></section>
+
+<section class="end"><div class="w">
+<h2>Siap punya website untuk usaha Anda?</h2>
+<p>Konsultasi gratis. Ceritakan dulu kebutuhan Anda.</p>
+<a class="btn wa">Mulai konsultasi</a>
+</div></section>
+</main>
+<a class="btn wa float">Order Sekarang</a>
+
+<footer class="w"><b>LatifDev</b><br>WhatsApp: <a class="wa">0813-6729-4253</a></footer>
+
+<script>
+document.querySelectorAll('.wa').forEach(function(a){
+  var pesan = a.dataset.msg || 'Halo LatifDev 👋 Saya mau order website.\n\nNama: \nNama usaha: \nJenis website: (landing page / company profile / toko online / sekolah)\nBudget: \nTarget selesai: \n\nMohon info langkah selanjutnya. Terima kasih!';
+  a.href = 'https://wa.me/6281367294253?text=' + encodeURIComponent(pesan);
+  a.target = '_blank';
+  a.rel = 'noopener';
+});
+</script>
+</body>
+</html>
